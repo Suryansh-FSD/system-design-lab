@@ -70,6 +70,7 @@ Plain-English definitions of key terms from the chapters, in alphabetical order,
 - **Tenant isolation** — Keeping each customer's data closed to other customers in a shared system, checked before any other rule. Taught in [25 Authorization](25-authorization/).
 - **Token bucket** — A rate-limiting algorithm that refills tokens at a steady rate up to a burst capacity, allowing short bursts while enforcing an average rate. Taught in [01 Rate Limiter](01-rate-limiter/).
 - **Utilization** — The share of time that workers are busy; waiting time rises sharply as it gets near 100%. Taught in [26 Capacity estimation](26-capacity-estimation/).
+- **Virtual node** — One of many points a server gets on a hash ring, which evens out how many keys each server owns. Taught in [03 Consistent Hashing](03-consistent-hashing/).
 - **Visibility timeout** — The duration a message queue hides an in-flight message from other workers before assuming the worker crashed and redelivering it. Taught in [06 Message Queue](06-message-queue/).
 - **Watermark** — A moving timestamp threshold in stream processing estimating that all events earlier than it have arrived, triggering window results. Taught in [23 Stream Processing & Windowing](23-stream-windowing/).
 - **Write-ahead log (WAL)** — An append-only log on disk where every change is recorded before being applied to data pages, enabling crash recovery. Taught in [11 Write-Ahead Log](11-write-ahead-log/).
