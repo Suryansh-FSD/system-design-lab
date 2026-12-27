@@ -29,6 +29,7 @@ Plain-English definitions of key terms from the chapters, in alphabetical order,
 - **Head sampling** — Deciding whether to record a distributed trace at the very start of the request, before knowing if it will fail or be slow. Taught in [24 Distributed Tracing](24-distributed-tracing/).
 - **Hot key** — A single key that receives a disproportionate share of traffic, capable of overloading one cache node or shard. Taught in [20 Caching Strategies](20-caching-strategies/).
 - **Idempotency key** — A client-generated unique token sent with a mutating request so retries return the original result instead of applying the operation twice. Taught in [13 Idempotency Keys & Retries](13-idempotency-and-retries/).
+- **IDOR (insecure direct object reference)** — A bug where the server uses an object ID from the client without checking that the user may touch that object. Taught in [25 Authorization](25-authorization/).
 - **Inverted index** — A mapping from each term to the list of documents (postings) that contain it, enabling fast full-text search without scanning every document. Taught in [22 Inverted Index & Search](22-search-inverted-index/).
 - **Jitter** — Adding randomness to retry backoff delays so many failing clients do not retry at the exact same instant and create a synchronized spike. Taught in [13 Idempotency Keys & Retries](13-idempotency-and-retries/).
 - **Leader election** — A protocol by which a cluster of nodes agrees on a single coordinator and replaces it if it fails. Taught in [10 Leader Election](10-leader-election/).
