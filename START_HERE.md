@@ -75,6 +75,7 @@ Then pick the route that fits you:
 - **An interview soon:** the short routes in [How to study](README.md#how-to-study), then the [mock interviews](interviews/).
 - **A month:** the [4-week study plan](STUDY_PLAN.md), one chapter a day with a mock interview each week.
 - **The night before:** the [cheat sheet](CHEATSHEET.md), and `python quiz.py` for 10 random questions.
+- **A term you forgot:** the [glossary](GLOSSARY.md).
 - **Just curious:** the [chapter list](README.md#the-chapters). Raft ([chapter 18](18-raft-consensus/)) is the deep end: 200 randomized crash-and-partition runs, checked for safety.
 
 Found a number that looks wrong, or a demo that needs improvement? Contact [Manish Tiwari](https://github.com/manishtiwari2) or submit a pull request. Corrections are fixed and credited.
