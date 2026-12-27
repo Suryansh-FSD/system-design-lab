@@ -4,6 +4,7 @@ Plain-English definitions of key terms from the chapters, in alphabetical order,
 
 - **Allowed lateness** — An extra grace period after a window's watermark passes during which late events are still accepted and the window's result is updated. Taught in [23 Stream Processing & Windowing](23-stream-windowing/).
 - **Async replication** — A replication mode where the primary confirms a write to the client before replicas have received it, trading durability on failover for lower write latency. Taught in [19 Database Replication](19-database-replication/).
+- **Authentication** — Proving who a user is, for example with a login, a session or a token. Taught in [25 Authorization](25-authorization/).
 - **Backpressure** — Pushing back on callers (or slowing intake) when a service's queue or capacity is full so work does not pile up past its deadline. Taught in [30 Backpressure & Load Shedding](30-backpressure-load-shedding/).
 - **Base62** — A way to write a number with 62 symbols (0-9, a-z, A-Z), giving a short code that is safe in a URL. Taught in [05 URL Shortener](05-url-shortener/).
 - **Birthday problem** — The maths showing that random picks collide sooner than you would expect, with collisions growing with the square of how many you draw. Taught in [05 URL Shortener](05-url-shortener/).
