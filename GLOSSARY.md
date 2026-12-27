@@ -23,6 +23,7 @@ Plain-English definitions of key terms from the chapters, in alphabetical order,
 - **Edge cache (CDN)** — A cache placed geographically close to users that serves static or cacheable responses without hitting the origin server. Taught in [21 CDN & Edge Caching](21-cdn-edge-caching/).
 - **ETag** — An HTTP validator header representing a specific version of a resource so a cache or client can revalidate without re-downloading unchanged bytes. Taught in [21 CDN & Edge Caching](21-cdn-edge-caching/).
 - **Event sourcing** — Storing every state change as an append-only sequence of immutable events rather than overwriting the current state in place. Taught in [14 Event Sourcing](14-event-sourcing/).
+- **Event time** — The time an event happened, stamped by the device, as opposed to the time it reached the server. Taught in [23 Stream Processing & Windowing](23-stream-windowing/).
 - **Fencing token** — A monotonically increasing number issued with a lock or lease so a storage server can reject stale writes from a paused or zombie holder. Taught in [09 Distributed Lock](09-distributed-lock/).
 - **Geohash** — A string encoding of latitude and longitude into a grid cell where nearby points usually share a prefix, though cell boundaries require checking neighbors. Taught in [16 Geohashing](16-geohashing/).
 - **Gossip protocol** — A peer-to-peer dissemination pattern where nodes periodically exchange state with random peers until cluster membership or updates converge. Taught in [15 Gossip Protocol](15-gossip-protocol/).
