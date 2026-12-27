@@ -40,6 +40,7 @@ Plain-English definitions of key terms from the chapters, in alphabetical order,
 - **LSM tree** — A Log-Structured Merge-tree that buffers writes in memory and flushes sorted runs sequentially to disk, trading read amplification for fast writes. Taught in [27 Database Indexes](27-database-indexes/).
 - **Merkle tree** — A hash tree where each parent node hashes its children, allowing two replicas to pinpoint differing data ranges in logarithmic steps. Taught in [17 Merkle Trees](17-merkle-trees/).
 - **Optimistic concurrency control** — Checking an expected version number on write and rejecting the update if another writer changed the record in the meantime. Taught in [14 Event Sourcing](14-event-sourcing/).
+- **Peak factor** — How many times busier the busiest hour is than the average, used to size a system for its peak. Taught in [26 Capacity estimation](26-capacity-estimation/).
 - **Poison message** — A malformed or unprocessable message that repeatedly fails and would loop forever without a retry limit and dead-letter queue. Taught in [06 Message Queue](06-message-queue/).
 - **Quorum** — The minimum number of nodes (typically a majority) that must agree on a read, write, or vote for an operation to succeed safely. Taught in [18 Raft Consensus](18-raft-consensus/).
 - **Raft** — A consensus algorithm that keeps a replicated log consistent across a cluster using leader election, heartbeats, and majority quorums. Taught in [18 Raft Consensus](18-raft-consensus/).
