@@ -40,6 +40,7 @@ Plain-English definitions of key terms from the chapters, in alphabetical order,
 - **Inverted index** — A mapping from each term to the list of documents (postings) that contain it, enabling fast full-text search without scanning every document. Taught in [22 Inverted Index & Search](22-search-inverted-index/).
 - **Jitter** — Adding randomness to retry backoff delays so many failing clients do not retry at the exact same instant and create a synchronized spike. Taught in [13 Idempotency Keys & Retries](13-idempotency-and-retries/).
 - **Leader election** — A protocol by which a cluster of nodes agrees on a single coordinator and replaces it if it fails. Taught in [10 Leader Election](10-leader-election/).
+- **Lease** — A lock that expires on its own after a set time unless its holder renews it. Taught in [09 Distributed Lock](09-distributed-lock/).
 - **Least connections** — A load-balancing strategy that routes each new request to the backend server currently handling the fewest active requests. Taught in [04 Load Balancer](04-load-balancer/).
 - **Little's Law** — The average number of requests in a system equals the arrival rate times the average time each one spends there. Taught in [26 Capacity estimation](26-capacity-estimation/).
 - **Load shedding** — Intentionally dropping or rejecting excess requests early when a system is overloaded so the remaining requests can finish on time. Taught in [30 Backpressure & Load Shedding](30-backpressure-load-shedding/).
