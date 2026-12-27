@@ -33,6 +33,7 @@ Plain-English definitions of key terms from the chapters, in alphabetical order,
 - **Group commit** — Saving writes that arrive close together with one fsync, and confirming them all after it. Taught in [11 Write-Ahead Log](11-write-ahead-log/).
 - **Hash ring** — The circular keyspace used by consistent hashing where each server owns the arc from the previous server's position up to its own. Taught in [03 Consistent Hashing](03-consistent-hashing/).
 - **Head sampling** — Deciding whether to record a distributed trace at the very start of the request, before knowing if it will fail or be slow. Taught in [24 Distributed Tracing](24-distributed-tracing/).
+- **Health check** — A small probe sent on a timer to each backend, so a load balancer can stop sending traffic to failed ones. Taught in [04 Load Balancer](04-load-balancer/).
 - **Hot key** — A single key that receives a disproportionate share of traffic, capable of overloading one cache node or shard. Taught in [20 Caching Strategies](20-caching-strategies/).
 - **Idempotency key** — A client-generated unique token sent with a mutating request so retries return the original result instead of applying the operation twice. Taught in [13 Idempotency Keys & Retries](13-idempotency-and-retries/).
 - **IDOR (insecure direct object reference)** — A bug where the server uses an object ID from the client without checking that the user may touch that object. Taught in [25 Authorization](25-authorization/).
