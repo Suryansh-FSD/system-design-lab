@@ -64,6 +64,7 @@ Plain-English definitions of key terms from the chapters, in alphabetical order,
 - **Sliding window** — A rate-limiting or stream-processing window that tracks events over a moving time interval rather than fixed calendar boundaries. Taught in [01 Rate Limiter](01-rate-limiter/).
 - **Snapshot isolation** — An isolation level where each transaction reads from a consistent point-in-time snapshot, preventing dirty reads but still allowing write skew. Taught in [28 Transactions & Isolation](28-transactions-and-isolation/).
 - **Span** — The record of one service's work on a request, with its name, start, end and whether it failed. Taught in [24 Distributed Tracing](24-distributed-tracing/).
+- **Stale-while-revalidate** — Serving an expired cached copy for a short time while fetching a fresh one in the background. Taught in [21 CDN & Edge Caching](21-cdn-edge-caching/).
 - **Tail sampling** — Deciding whether to keep a distributed trace after the request finishes, so all errors and slow traces can be retained. Taught in [24 Distributed Tracing](24-distributed-tracing/).
 - **Tenant isolation** — Keeping each customer's data closed to other customers in a shared system, checked before any other rule. Taught in [25 Authorization](25-authorization/).
 - **Token bucket** — A rate-limiting algorithm that refills tokens at a steady rate up to a burst capacity, allowing short bursts while enforcing an average rate. Taught in [01 Rate Limiter](01-rate-limiter/).
