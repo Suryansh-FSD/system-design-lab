@@ -74,4 +74,5 @@ Plain-English definitions of key terms from the chapters, in alphabetical order,
 - **Visibility timeout** — The duration a message queue hides an in-flight message from other workers before assuming the worker crashed and redelivering it. Taught in [06 Message Queue](06-message-queue/).
 - **Watermark** — A moving timestamp threshold in stream processing estimating that all events earlier than it have arrived, triggering window results. Taught in [23 Stream Processing & Windowing](23-stream-windowing/).
 - **Write-ahead log (WAL)** — An append-only log on disk where every change is recorded before being applied to data pages, enabling crash recovery. Taught in [11 Write-Ahead Log](11-write-ahead-log/).
+- **Write-back** — Writing only to the cache and saving to the database later in batches; unsaved writes are lost if the cache dies. Taught in [20 Caching Strategies](20-caching-strategies/).
 - **Write-through** — A caching strategy where every write goes to both the cache and the backing store synchronously, keeping the cache warm and consistent. Taught in [20 Caching Strategies](20-caching-strategies/).
