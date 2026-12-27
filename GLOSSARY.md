@@ -34,6 +34,7 @@ Plain-English definitions of key terms from the chapters, in alphabetical order,
 - **Jitter** — Adding randomness to retry backoff delays so many failing clients do not retry at the exact same instant and create a synchronized spike. Taught in [13 Idempotency Keys & Retries](13-idempotency-and-retries/).
 - **Leader election** — A protocol by which a cluster of nodes agrees on a single coordinator and replaces it if it fails. Taught in [10 Leader Election](10-leader-election/).
 - **Least connections** — A load-balancing strategy that routes each new request to the backend server currently handling the fewest active requests. Taught in [04 Load Balancer](04-load-balancer/).
+- **Little's Law** — The average number of requests in a system equals the arrival rate times the average time each one spends there. Taught in [26 Capacity estimation](26-capacity-estimation/).
 - **Load shedding** — Intentionally dropping or rejecting excess requests early when a system is overloaded so the remaining requests can finish on time. Taught in [30 Backpressure & Load Shedding](30-backpressure-load-shedding/).
 - **LRU cache** — A bounded cache that evicts the least recently used item when full, betting that recently used items will be needed again. Taught in [02 LRU Cache](02-lru-cache/).
 - **LSM tree** — A Log-Structured Merge-tree that buffers writes in memory and flushes sorted runs sequentially to disk, trading read amplification for fast writes. Taught in [27 Database Indexes](27-database-indexes/).
