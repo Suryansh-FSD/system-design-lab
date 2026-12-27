@@ -2,6 +2,8 @@
 
 Study 24 core chapters in 4 weeks. Some interviews use material from the extra chapters. Preview the linked sections beforehand and finish those chapters at your own pace. Each week has six chapter days and one interview practice day. Before your first mock interview, review [Capacity Estimation](26-capacity-estimation/) and keep [NUMBERS.md](NUMBERS.md) available.
 
+Forgot a term? Look it up in the [glossary](GLOSSARY.md).
+
 **Track your progress.** Fork the repo, then tick the boxes in your fork as you go: open this file on GitHub, click the pencil, change `[ ]` to `[x]` and commit. Your fork becomes a record of what you've studied.
 
 ## Every day, about 1 to 2 hours
