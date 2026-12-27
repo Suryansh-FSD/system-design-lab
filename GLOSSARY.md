@@ -30,6 +30,7 @@ Plain-English definitions of key terms from the chapters, in alphabetical order,
 - **Geohash** — A string encoding of latitude and longitude into a grid cell where nearby points usually share a prefix, though cell boundaries require checking neighbors. Taught in [16 Geohashing](16-geohashing/).
 - **Goodput** — The answers per second that arrive in time to be used; it can be zero while throughput looks full. Taught in [30 Backpressure and load shedding](30-backpressure-load-shedding/).
 - **Gossip protocol** — A peer-to-peer dissemination pattern where nodes periodically exchange state with random peers until cluster membership or updates converge. Taught in [15 Gossip Protocol](15-gossip-protocol/).
+- **Group commit** — Saving writes that arrive close together with one fsync, and confirming them all after it. Taught in [11 Write-Ahead Log](11-write-ahead-log/).
 - **Hash ring** — The circular keyspace used by consistent hashing where each server owns the arc from the previous server's position up to its own. Taught in [03 Consistent Hashing](03-consistent-hashing/).
 - **Head sampling** — Deciding whether to record a distributed trace at the very start of the request, before knowing if it will fail or be slow. Taught in [24 Distributed Tracing](24-distributed-tracing/).
 - **Hot key** — A single key that receives a disproportionate share of traffic, capable of overloading one cache node or shard. Taught in [20 Caching Strategies](20-caching-strategies/).
