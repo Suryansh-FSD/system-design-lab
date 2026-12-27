@@ -54,6 +54,7 @@ Plain-English definitions of key terms from the chapters, in alphabetical order,
 - **Raft** — A consensus algorithm that keeps a replicated log consistent across a cluster using leader election, heartbeats, and majority quorums. Taught in [18 Raft Consensus](18-raft-consensus/).
 - **Range sharding** — Partitioning data across shards by contiguous key ranges, which supports range queries well but can concentrate sequential writes on one shard. Taught in [12 Database Sharding](12-database-sharding/).
 - **Read committed** — An isolation level that prevents dirty reads but still allows non-repeatable reads and lost updates between concurrent transactions. Taught in [28 Transactions & Isolation](28-transactions-and-isolation/).
+- **Read-your-writes** — A guarantee that after writing, a user's later reads show that write, even when replicas lag. Taught in [19 Database Replication](19-database-replication/).
 - **Replication lag** — The delay between a write committing on the primary database and appearing on a read replica. Taught in [19 Database Replication](19-database-replication/).
 - **Semi-sync replication** — A replication mode where the primary waits for at least one replica to acknowledge a write before confirming it to the client. Taught in [19 Database Replication](19-database-replication/).
 - **Serializable** — The strongest transaction isolation level, guaranteeing that concurrent transactions produce the same result as if they ran one after another. Taught in [28 Transactions & Isolation](28-transactions-and-isolation/).
