@@ -25,6 +25,7 @@ Plain-English definitions of key terms from the chapters, in alphabetical order,
 - **Event sourcing** — Storing every state change as an append-only sequence of immutable events rather than overwriting the current state in place. Taught in [14 Event Sourcing](14-event-sourcing/).
 - **Event time** — The time an event happened, stamped by the device, as opposed to the time it reached the server. Taught in [23 Stream Processing & Windowing](23-stream-windowing/).
 - **Exponential backoff** — Waiting longer after each failed attempt, for example doubling the delay up to a cap. Taught in [13 Idempotency Keys & Retries](13-idempotency-and-retries/).
+- **False positive** — A wrong "maybe": a Bloom filter says a key may be present although it was never added. Taught in [08 Bloom Filter](08-bloom-filter/).
 - **Fencing token** — A monotonically increasing number issued with a lock or lease so a storage server can reject stale writes from a paused or zombie holder. Taught in [09 Distributed Lock](09-distributed-lock/).
 - **Geohash** — A string encoding of latitude and longitude into a grid cell where nearby points usually share a prefix, though cell boundaries require checking neighbors. Taught in [16 Geohashing](16-geohashing/).
 - **Gossip protocol** — A peer-to-peer dissemination pattern where nodes periodically exchange state with random peers until cluster membership or updates converge. Taught in [15 Gossip Protocol](15-gossip-protocol/).
