@@ -3,6 +3,7 @@
 Plain-English definitions of key terms from the chapters, in alphabetical order, with a link to the chapter that teaches each one.
 
 - **Allowed lateness** — An extra grace period after a window's watermark passes during which late events are still accepted and the window's result is updated. Taught in [23 Stream Processing & Windowing](23-stream-windowing/).
+- **Anti-entropy repair** — Finding and fixing differences that build up between copies of the same data, often using Merkle trees. Taught in [17 Merkle Trees](17-merkle-trees/).
 - **Async replication** — A replication mode where the primary confirms a write to the client before replicas have received it, trading durability on failover for lower write latency. Taught in [19 Database Replication](19-database-replication/).
 - **Authentication** — Proving who a user is, for example with a login, a session or a token. Taught in [25 Authorization](25-authorization/).
 - **Authorization** — Deciding whether this user may do this action to this object, checked on every request. Taught in [25 Authorization](25-authorization/).
