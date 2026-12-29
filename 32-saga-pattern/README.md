@@ -56,7 +56,7 @@ after retry: stock=10, balance=200
 
 All in [saga.py](saga.py):
 
-- [`SagaStep`](saga.py#L14-L20): pairs one forward action with its undoing compensating action.
+- [`SagaStep`](saga.py#L14-L19): pairs one forward action with its undoing compensating action.
 - [`SagaExecutionResult`](saga.py#L23-L32): records final status (`COMMITTED`, `ROLLED_BACK`, `COMPENSATION_FAILED`) and step-by-step audit log.
 - [`SagaOrchestrator`](saga.py#L35-L108): executes forward steps, tracks idempotency keys, and runs `_compensate()` in reverse order on failure.
 - [`OrderServices`](saga.py#L111-L154) and [`build_order_steps`](saga.py#L157-L163): in-memory inventory, payment, and shipping services wired into a 3-step order workflow.
