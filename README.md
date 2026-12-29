@@ -1,6 +1,6 @@
 # System Design Lab
 
-**Run 31 system design concepts in plain Python and watch each one work, with nothing to install.**
+**Run 32 system design concepts in plain Python and watch each one work, with nothing to install.**
 
 [![CI](https://github.com/manishtiwari2/system-design-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/manishtiwari2/system-design-lab/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -50,7 +50,7 @@ Then read the chapter's README, for example [03 Consistent Hashing](03-consisten
 
 **Most system design resources tell you how things work. This one lets you run them.**
 
-31 core system design concepts, each as roughly 150 lines of readable Python that you run with one command, and that **shows you the idea working**: the double charge an idempotency key prevents, the 80% of keys that move when you add a server to `hash % N`, the committed write a Raft cluster refuses to lose. Each chapter then tells you what real systems do differently, and what interviewers will ask you about it.
+32 core system design concepts, each as roughly 150 lines of readable Python that you run with one command, and that **shows you the idea working**: the double charge an idempotency key prevents, the 80% of keys that move when you add a server to `hash % N`, the committed write a Raft cluster refuses to lose. Each chapter then tells you what real systems do differently, and what interviewers will ask you about it.
 
 - **Runnable, not just readable.** `python demo.py` prints the concept happening. No frameworks, no `pip install`: Python 3.11+ standard library only.
 - **Every number is real.** CI checks each README's output against a fresh run on Linux and Windows on every push, and on macOS daily. Nothing is typed by hand.
@@ -118,6 +118,7 @@ You can also run `python demo.py` and `python -m unittest` directly inside any c
 | 14 | [Event Sourcing](14-event-sourcing/) | Two servers overdraw an account to -50 without a version check; with one, the second withdrawal is re-decided and refused |
 | 19 | [Database Replication](19-database-replication/) | Reading 50 ms after a write, 101 of 200 users saw stale data on a replica; async failover lost 3 confirmed writes, semi-sync 27 when its acking replica died too |
 | 23 | [Stream Processing & Windowing](23-stream-windowing/) | Counting by arrival time puts 3,148 taps in the wrong minute; a 30 s watermark makes first results 96.7% complete, and allowed lateness makes every count exact |
+| 32 | [Saga Pattern](32-saga-pattern/) | A shipping failure after inventory reservation and payment triggers reverse-order compensations, restoring `stock=10` and `balance=200` with idempotent retries |
 
 ### Part 4 · Coordinating many machines
 
@@ -189,7 +190,7 @@ A 120-question multiple-choice quiz (4 per chapter, separate from the 240 interv
 
 ## Night-before cheat sheet
 
-[CHEATSHEET.md](CHEATSHEET.md) puts all 31 chapters on one page: the idea, the trade-off, the number to remember from each demo, and the interview question it answers.
+[CHEATSHEET.md](CHEATSHEET.md) puts all 32 chapters on one page: the idea, the trade-off, the number to remember from each demo, and the interview question it answers.
 
 [NUMBERS.md](NUMBERS.md) is the page of figures for estimates: latencies, powers of two, requests per day to per second, and the downtime each nine allows. A test recalculates every computed figure on it.
 

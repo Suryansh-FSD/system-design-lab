@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" width="760" height="280" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="760" height="280" fill="#0B0D10"/>
+
+  <rect x="24" y="34" width="150" height="64" rx="6" fill="#12151A" stroke="#262B33" stroke-width="1.5"/>
+  <text x="99" y="62" text-anchor="middle" fill="#ECE8E1" font-size="14" font-weight="600">1. Inventory</text>
+  <text x="99" y="82" text-anchor="middle" fill="#3DD6B5" font-size="14">reserve_inventory</text>
+
+  <rect x="214" y="34" width="150" height="64" rx="6" fill="#12151A" stroke="#262B33" stroke-width="1.5"/>
+  <text x="289" y="62" text-anchor="middle" fill="#ECE8E1" font-size="14" font-weight="600">2. Payment</text>
+  <text x="289" y="82" text-anchor="middle" fill="#3DD6B5" font-size="14">charge_payment</text>
+
+  <rect x="404" y="34" width="150" height="64" rx="6" fill="#12151A" stroke="#FF5A4E" stroke-width="1.5"/>
+  <text x="479" y="62" text-anchor="middle" fill="#ECE8E1" font-size="14" font-weight="600">3. Shipping</text>
+  <text x="479" y="82" text-anchor="middle" fill="#FF5A4E" font-size="14">FAILED</text>
+
+  <rect x="594" y="34" width="142" height="64" rx="6" fill="#12151A" stroke="#262B33" stroke-width="1.5"/>
+  <text x="665" y="62" text-anchor="middle" fill="#ECE8E1" font-size="14" font-weight="600">Orchestrator</text>
+  <text x="665" y="82" text-anchor="middle" fill="#FFB224" font-size="14">ROLLED_BACK</text>
+
+  <rect x="24" y="170" width="150" height="64" rx="6" fill="#12151A" stroke="#FFB224" stroke-width="1.5"/>
+  <text x="99" y="198" text-anchor="middle" fill="#ECE8E1" font-size="14" font-weight="600">Compensate 1</text>
+  <text x="99" y="218" text-anchor="middle" fill="#FFB224" font-size="14">release_inventory</text>
+
+  <rect x="214" y="170" width="150" height="64" rx="6" fill="#12151A" stroke="#FFB224" stroke-width="1.5"/>
+  <text x="289" y="198" text-anchor="middle" fill="#ECE8E1" font-size="14" font-weight="600">Compensate 2</text>
+  <text x="289" y="218" text-anchor="middle" fill="#FFB224" font-size="14">refund_payment</text>
+
+  <line x1="174" y1="66" x2="214" y2="66" stroke="#3DD6B5" stroke-width="2"/>
+  <line x1="364" y1="66" x2="404" y2="66" stroke="#FF5A4E" stroke-width="2"/>
+  <line x1="554" y1="66" x2="594" y2="66" stroke="#FF5A4E" stroke-width="2"/>
+
+  <line x1="479" y1="98" x2="289" y2="170" stroke="#FFB224" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="214" y1="202" x2="174" y2="202" stroke="#FFB224" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="415" y="148" fill="#8B919B" font-size="14">reverse-order compensation</text>
+</svg>
